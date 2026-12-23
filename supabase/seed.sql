@@ -1,0 +1,1 @@
+-- Seed data is created by the Node seed script: `npm run seed` (uses bcrypt hashes).
