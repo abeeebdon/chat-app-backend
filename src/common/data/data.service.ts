@@ -59,7 +59,7 @@ export class DataService {
       .single();
     if (error || !data) {
       throw new ServiceUnavailableException(
-        'Unable to create the account right now.',
+        error?.message ?? 'Unable to create the account right now.',
       );
     }
     return data as AccountRow;

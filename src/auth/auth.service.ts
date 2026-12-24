@@ -46,7 +46,10 @@ export class AuthService {
     const { data, error } = await this.supabase.getAuthClient().auth.signUp({
       email: input.email,
       password: input.password,
-      options: { data: { name: input.name } },
+      options: {
+        data: { name: input.name },
+        emailRedirectTo: input.emailRedirectTo ?? '',
+      },
     });
     if (error) throw new Error(error.message);
     return {

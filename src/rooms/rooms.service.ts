@@ -159,7 +159,7 @@ export class RoomsService {
       );
     }
 
-    const account = await this.data.ensureAccount(email);
+    const account = await this.data.ensureAccount(email, input.name);
     const { error } = await this.data.client.from('room_members').insert({
       room_id: roomId,
       email,

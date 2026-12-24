@@ -26,6 +26,7 @@ export const registerSchema = z
     password: z.string().min(8, 'Use at least 8 characters.'),
     confirmPassword: z.string().optional(),
     acceptedTerms: z.boolean().optional(),
+    emailRedirectTo: z.string().optional(),
   })
   .superRefine((value, context) => {
     if (

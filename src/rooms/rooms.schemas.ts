@@ -22,6 +22,7 @@ export type CreateRoomInput = z.infer<typeof createRoomSchema>;
 
 export const addMemberSchema = z.object({
   email: emailField,
+  name: z.string(),
 });
 
 export type AddMemberInput = z.infer<typeof addMemberSchema>;

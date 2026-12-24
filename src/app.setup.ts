@@ -5,7 +5,7 @@ import { HttpExceptionFilter } from './common/filters/http-exception.filter.js';
 export function configureApp(app: INestApplication): void {
   app.setGlobalPrefix('api');
   app.enableCors({
-    origin: process.env.FRONTEND_URL || 'http://localhost:3000',
+    origin: process.env.FRONTEND_URL || 'http://localhost:3001',
     credentials: true,
   });
   app.use(cookieParser());
